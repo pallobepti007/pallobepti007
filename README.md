@@ -36,5 +36,8 @@ I am a Mechanical Engineering graduate (Diploma from **MAWTS Institute of Techno
 
 ### 📫 Connect With Me
 * **Portfolio:** [epti007.netlify.app](https://epti007.netlify.app/)
+* **LinkedIn:** [linkedin.com/in/epti007](https://www.linkedin.com/in/epti007)
+* **Facebook:** [Pallob Mistry](https://www.facebook.com/profile.php?id=61595626328682)
 * **Location:** Mirpur-1, Dhaka-1216, Bangladesh
 * **Email:** Pallobepti007@gmail.com
+
