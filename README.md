@@ -2,13 +2,13 @@
 
 ### Mechanical Engineering Student • Executive Photographer • Operations & Digital Creator
 
-I am a Mechanical Engineering graduate (Diploma from **MAWTS Institute of Technology**) currently pursuing my **B.Sc. in Mechanical Engineering** at **World University of Bangladesh**. Alongside my engineering studies, I work as an **Executive Photographer at Showcase Magazine (A concern of Akhter Group)**[cite: 6], with prior experience in corporate client operations (**Service Chai**), e-commerce store management (**Daraz**), and commercial photography (**Eye Candid**).
+I am a Mechanical Engineering graduate (Diploma from **MAWTS Institute of Technology**) currently pursuing my **B.Sc. in Mechanical Engineering** at **World University of Bangladesh**. Alongside my engineering studies, I work as an **Executive Photographer at Showcase Magazine (A concern of Akhter Group)**, with prior experience in corporate client operations (**Service Chai**), e-commerce store management (**Daraz**), and commercial photography (**Eye Candid**).
 
 ---
 
 ### 🔧 Core Skills & Domains
-* **Engineering & Technical:** Mechanical Engineering Fundamentals, Machine Shop Operations (Lathe, Milling, Shaping), AutoCAD Basics, Technical Documentation, **ESP32** Smart Control & BMS Concepts[cite: 8]
-* **Visual & Creative Media:** Editorial, Architectural, Furniture, Product & Street Photography; Photo Retouching (**Adobe Photoshop**, **Adobe Lightroom**); Creative Writing[cite: 6, 8]
+* **Engineering & Technical:** Mechanical Engineering Fundamentals, Machine Shop Operations (Lathe, Milling, Shaping), AutoCAD Basics, Technical Documentation, **ESP32** Smart Control & BMS Concepts
+* **Visual & Creative Media:** Editorial, Architectural, Furniture, Product & Street Photography; Photo Retouching (**Adobe Photoshop**, **Adobe Lightroom**); Creative Writing
 * **Operations & Digital Tools:** E-Commerce Store Operations & Cataloging, Corporate Client Support & SLA Compliance, **Microsoft Office** (Excel, Word, PowerPoint), **Google Workspace**, Git/GitHub
 
 ---
