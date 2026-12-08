@@ -1,43 +1,40 @@
-# Hi there, I'm Pallob Mistry (Epti) 👋
+### Hi there, I'm Pallob Mistry (Epti) 👋
 
-### Mechanical Engineering Student • Executive Photographer • Operations & Digital Creator
+**Mechanical Engineering Student • Photographer (35mm, Architectural, Editorial, Street & Documentary) • Creative Work**
 
-I am a Mechanical Engineering graduate (Diploma from **MAWTS Institute of Technology**) currently pursuing my **B.Sc. in Mechanical Engineering** at **World University of Bangladesh**. Alongside my engineering studies, I work as an **Executive Photographer at Showcase Magazine (A concern of Akhter Group)**, with prior experience in corporate client operations (**Service Chai**), e-commerce store management (**Daraz**), and commercial photography (**Eye Candid**).
+I am a Mechanical Engineering graduate (Diploma from MAWTS Institute of Technology) currently pursuing a B.Sc. in Mechanical Engineering at World University of Bangladesh. Alongside my engineering studies, I work as a photographer at **Showcase Magazine** (a concern of Akhter Group Ltd.) and create independent visual work, photo editing, and creative writing.
 
 ---
 
-### 🔧 Core Skills & Domains
-* **Engineering & Technical:** Mechanical Engineering Fundamentals, Machine Shop Operations (Lathe, Milling, Shaping), AutoCAD Basics, Technical Documentation, **ESP32** Smart Control & BMS Concepts
-* **Visual & Creative Media:** Editorial, Architectural, Furniture, Product & Street Photography; Photo Retouching (**Adobe Photoshop**, **Adobe Lightroom**); Creative Writing
-* **Operations & Digital Tools:** E-Commerce Store Operations & Cataloging, Corporate Client Support & SLA Compliance, **Microsoft Office** (Excel, Word, PowerPoint), **Google Workspace**, Git/GitHub
+### 🎯 Core Skills & Domains
+* **Photography & Visual Work:** 35mm, Architectural, Editorial, Street, Documentary & Product Photography; Photo Retouching (Adobe Photoshop, Adobe Lightroom)
+* **Engineering & Technical:** Mechanical Engineering fundamentals, Machine Shop Operations (Lathe, Milling, Shaping), AutoCAD basics, Technical Documentation
+* **Creative & Digital Work:** Creative Writing, E-Commerce Store Operations & Cataloging, Customer Support, Microsoft Office, Google Workspace, Git/GitHub
 
 ---
 
 ### 💼 Experience Highlights
-* **Executive, Photographer** — *Showcase Magazine (A concern of Akhter Group)* `(Sep 2026 – Present)`
-* **Customer Service & Corporate Operations Executive** — *Service Chai (Robi Axentec & Project Shikho)* `(Dec 2025 – Aug 2026)`
-* **E-Commerce Merchant & Store Operations Manager** — *Daraz Bangladesh* `(2021 – 2025)`
-* **Still Photographer & Creative Contributor** — *Independent Projects & Eye Candid* `(2018 – Present)`
+* **Photographer — Showcase Magazine** *(A concern of Akhter Group Ltd.)*
+* **Call Center, Sales & Customer Service Executive — Service Chai** *(Dec 2025 – Aug 2026 | Shikho & Robi Axentec projects)*
+* **Independent Store Seller — Daraz Bangladesh** *(2021 – 2025)*
+* **Independent Photographer & Stock Contributor** *(Independent photography since 2018; Eye Candid 2022–2024)*
 
 ---
 
 ### 🎓 Education & Training
 * **B.Sc. in Mechanical Engineering** — World University of Bangladesh *(Ongoing)*
-* **Diploma in Mechanical Engineering** — MAWTS Institute of Technology *(GPA: 3.46/4.00)*
-* **Professional Certificate in Street Photography & Visual Storytelling** — Pathshala South Asian Media Institute
-* **Mechanical Machine Shop Practice & Industrial Fundamentals** — MAWTS Institute of Technology
+* **Diploma in Engineering (Mechanical)** — MAWTS Institute of Technology
+* **Photography & Visual Storytelling Training** — Pathshala South Asian Media Institute
 
 ---
 
 ### 🏆 Highlight
-* **100% Perfect Attendance Award (11 Consecutive Years)** — St. Paul's High School
+* **100% Perfect Attendance Award (11 Consecutive Years)** — From baby class through tenth grade
 
 ---
 
-### 📫 Connect With Me
-* **Portfolio:** [epti007.netlify.app](https://epti007.netlify.app/)
-* **LinkedIn:** [linkedin.com/in/epti007](https://www.linkedin.com/in/epti007)
-* **Facebook:** [Pallob Mistry](https://www.facebook.com/profile.php?id=61595626328682)
+### 🌐 Connect With Me
+* **Portfolio (35mm & Creative):** [pallob35mm.vercel.app](https://pallob35mm.vercel.app)
+* **Personal Portfolio:** [epti007.netlify.app](https://epti007.netlify.app)
 * **Location:** Mirpur-1, Dhaka-1216, Bangladesh
-* **Email:** Pallobepti007@gmail.com
-
+* **Email:** pallobepti007@gmail.com
